@@ -1,0 +1,54 @@
+.MuiAppBar-root {
+    z-index: 1201 !important;
+    position: relative;
+    /* min-height: 56px !important;  */
+    background-color: var(--white) !important;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px !important;
+} 
+
+.MuiToolbar-root{
+    min-height: 56px !important;
+    padding: 0px !important;
+}
+
+.headermenus{
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    text-transform: capitalize !important;
+    padding: 4px 10px !important;
+    letter-spacing: 0.09em !important;
+    color: var(--primary) !important; 
+    border-radius: 0px !important;
+    text-decoration: none !important;
+    border-bottom: 2px solid transparent !important;
+}
+
+.headermenus:hover{
+    color: var(--secondary) !important;
+    background-color: var(--white) !important; 
+}
+
+.headermenus:active{
+    color: var(--secondary) !important;
+    background-color: var(--white) !important;
+    border-bottom: 2px solid var(--secondary) !important;
+}
+
+/* Current route — desktop AppBar buttons */
+.headermenus.active {
+    color: var(--secondary) !important;
+    border-bottom: 2px solid var(--secondary) !important;
+}
+
+/* Mobile drawer: same “active” idea, left bar instead of underline */
+.drawer-nav {
+    border-bottom: none !important;
+    justify-content: flex-start !important;
+}
+
+.drawer-nav.active {
+    color: var(--secondary) !important;
+    border-left: 3px solid var(--secondary) !important;
+    padding-left: 13px !important;
+    background-color: rgba(0, 0, 0, 0.04) !important;
+}

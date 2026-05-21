@@ -1,0 +1,70 @@
+.login-textfield .MuiOutlinedInput-input {
+    background-color: var(--white) !important;
+    color: var(--black) !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    padding: 10px 12px !important;
+    border-radius: 8px !important;
+  } 
+
+  .login-textfield .MuiOutlinedInput-notchedOutline {
+    /* border-color: var(--primary); */
+    border-width: 1px !important;
+    border-radius: 8px !important;
+  }
+
+  .login-textfield .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: var(--primary);
+    border-width: 1px !important;
+    border-radius: 8px !important;
+  }
+
+  .login-textfield .MuiInputBase-root {
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    background-color: var(--white) !important;
+    border-radius: 8px !important;
+  }
+
+  .login-label{
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    color: var(--white) !important;
+    margin-bottom: 4px !important;
+    letter-spacing: 1.5px !important;
+  }
+
+  .MuiOutlinedInput-root input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 30px white inset !important;
+    -webkit-text-fill-color: #000000 !important;
+    background-color: #ffffff !important;
+  }
+
+  .login-btn {
+    background-color: var(--primary) !important;
+    border: 1px solid var(--primary) !important;
+    color: var(--white) !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+    line-height: normal !important;
+    text-transform: none !important;
+    padding: 6px 12px !important;
+    border-radius: 8px !important;
+    height: auto !important;
+    letter-spacing: 1.5px !important;
+}
+
+.form-heading {
+  color: var(--white) !important;
+  letter-spacing: 6px !important;
+  font-weight: 700 !important;
+  font-family: var(--font-playfair) !important;
+  font-size: 25px !important;
+  line-height: normal !important;
+}
+
+.formbx{
+  background-color: #ffffff4f;
+  padding: 30px !important;
+  border-radius: 6px;
+}

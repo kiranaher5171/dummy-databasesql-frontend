@@ -1,0 +1,40 @@
+.primary-btn {
+    background-color: var(--primary) !important;
+    border: 1px solid var(--primary) !important;
+    color: var(--white) !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+    line-height: normal !important;
+    text-transform: none !important;
+    padding: 6px 18px !important;
+    border-radius: 4px !important;
+    height: auto !important;
+    box-shadow: none !important;
+}
+
+.primary-outlined-btn {
+    background-color: transparent !important;
+    color: var(--primary) !important;
+    border: 1px solid var(--primary) !important;
+    font-weight: 500 !important;
+    font-size: 13px !important;
+    line-height: normal !important;
+    text-transform: none !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+}
+ 
+.icon-btn{
+    background-color: var(--gray) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--gray) !important;
+    padding: 6px !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    &:hover{
+        background-color: var(--primary) !important;
+        color: var(--white) !important;
+        border: 1px solid var(--primary) !important;
+    }
+}
