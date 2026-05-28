@@ -367,9 +367,10 @@ export default function ContactUsForm() {
       <Grid size={{ xs: 12, sm: 12, md: 12, lg: 12 }}>
         <Box className="textfield">
           <FormControlLabel
-            control={<Checkbox checked={isChecked} onChange={handleCheckboxChange} />}
+            control={<Checkbox size='small' sx={{ color: '#000' }} checked={isChecked} onChange={handleCheckboxChange} />}
+            className="textfield-label"
             label={
-              <> 
+              <span className="textfield-label"> 
                 I agree to the{' '}
                 <Link href="/terms-of-use" target="_blank" className="link">
                   Terms of Use
@@ -378,8 +379,8 @@ export default function ContactUsForm() {
                 <Link href="/privacy-policy" target="_blank" className="link">
                   Privacy Policy
                 </Link>
-                . * 
-              </>
+                . 
+              </span>
             }
           />
           {errors.checkbox ? (

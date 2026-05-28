@@ -6,7 +6,7 @@
     font-size: 13px !important;
     line-height: normal !important;
     text-transform: none !important;
-    padding: 6px 18px !important;
+    padding: 8px 18px !important;
     border-radius: 4px !important;
     height: auto !important;
     box-shadow: none !important;
@@ -20,7 +20,7 @@
     font-size: 13px !important;
     line-height: normal !important;
     text-transform: none !important;
-    padding: 6px 12px !important;
+    padding: 8px 12px !important;
     border-radius: 6px !important;
 }
  
@@ -28,7 +28,7 @@
     background-color: var(--gray) !important;
     color: var(--white) !important;
     border: 1px solid var(--gray) !important;
-    padding: 6px !important;
+    padding: 8px !important;
     border-radius: 6px !important;
     cursor: pointer !important;
     transition: all 0.3s ease !important;
